@@ -80,19 +80,13 @@ App para gestionar propiedades en alquiler: inquilinos, contratos, pagos y docum
 
 ### Lenguajes y frameworks
 
-<img src="https://skillicons.dev/icons?i=java,spring,flutter" alt="Java, Spring Boot y Flutter"/>
-
 Java · Spring Boot · Spring Data JPA · Flutter
 
 ### Bases de datos y mensajería
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,kafka" alt="PostgreSQL, MySQL, Firebase y Kafka"/>
-
 PostgreSQL · MySQL · Firebase · Kafka
 
 ### Calidad y entrega
-
-<img src="https://skillicons.dev/icons?i=docker,githubactions,git" alt="Docker, GitHub Actions y Git"/>
 
 JUnit · Mockito · Testcontainers · Docker · GitHub Actions · Git
 
@@ -101,8 +95,6 @@ JUnit · Mockito · Testcontainers · Docker · GitHub Actions · Git
 Claude · Claude Code · Antigravity
 
 ### Conocimientos básicos
-
-<img src="https://skillicons.dev/icons?i=kotlin,mongodb,python,html,css" alt="Kotlin, MongoDB, Python, HTML y CSS"/>
 
 Kotlin · Jetpack Compose · MongoDB · Python · HTML · CSS
 
