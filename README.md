@@ -37,7 +37,7 @@ API REST para repartir gastos e ingresos en grupo, con una app móvil en Flutter
 
 **Stack:** `Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `Flyway` · `Docker` · `GitHub Actions` · `Flutter`
 
-🔗 [API en producción (Swagger UI)](https://sharex-api-tj5h.onrender.com/swagger-ui/index.html) · código disponible bajo petición
+🎬 [Ver demo](https://angelbelzunce.github.io/gastos-compartidos-demo.mp4) · 🔗 [API en producción (Swagger UI)](https://sharex-api-tj5h.onrender.com/swagger-ui/index.html) *(puede tardar unos minutos en despertar)* · código disponible bajo petición
 
 ### 🏋️ myRoutine · app de rutinas de gimnasio
 
