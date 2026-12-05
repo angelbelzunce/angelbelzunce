@@ -80,23 +80,23 @@ App para gestionar propiedades en alquiler: inquilinos, contratos, pagos y docum
 
 ### Lenguajes y frameworks
 
-Java · Spring Boot · Spring Data JPA · Flutter
+`Java` · `Spring Boot` · `Spring Data JPA` · `Flutter`
 
 ### Bases de datos y mensajería
 
-PostgreSQL · MySQL · Firebase · Kafka
+`PostgreSQL` · `MySQL` · `Firebase` · `Kafka`
 
 ### Calidad y entrega
 
-JUnit · Mockito · Testcontainers · Docker · GitHub Actions · Git
+`JUnit` · `Mockito` · `Testcontainers` · `Docker` · `GitHub Actions` · `Git`
 
 ### Desarrollo con IA
 
-Claude · Claude Code · Antigravity
+`Claude` · `Claude Code` · `Antigravity`
 
 ### Conocimientos básicos
 
-Kotlin · Jetpack Compose · MongoDB · Python · HTML · CSS
+`Kotlin` · `Jetpack Compose` · `MongoDB` · `Python` · `HTML` · `CSS`
 
 ---
 
