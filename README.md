@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Ángel Belzunce
+# Ángel Belzunce
 
 ### Desarrollador backend · Java · Spring Boot · APIs REST · Microservicios
 
@@ -11,7 +11,7 @@
 
 ---
 
-## 🙋 Sobre mí
+## Sobre mí
 
 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, orientado al desarrollo backend con Java y Spring Boot. Me centro en diseñar APIs REST bien estructuradas, con persistencia en bases de datos relacionales (PostgreSQL, MySQL), seguridad con JWT y comunicación entre microservicios mediante Kafka.
 
@@ -21,25 +21,25 @@ Además de backend, he desarrollado y publicado una app móvil completa con Flut
 
 ---
 
-## 🚀 Proyectos
+## Proyectos
 
-### 🏦 Mini-Banco · API REST bancaria
+### Mini-Banco · API REST bancaria
 
 Backend de un banco sencillo con tres microservicios: autenticación, cuentas y notificaciones. Transferencias atómicas e idempotentes, control de concurrencia con bloqueo optimista, eventos fiables con Kafka y el patrón Outbox, y JWT firmado con RSA.
 
 **Stack:** `Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `Flyway` · `Kafka` · `Docker` · `Testcontainers` · `GitHub Actions`
 
-🔗 [Ver código en GitHub](https://github.com/angelbelzunce/mini-banco)
+[Ver código en GitHub](https://github.com/angelbelzunce/mini-banco)
 
-### 💸 Sharex · gastos compartidos
+### Sharex · gastos compartidos
 
 API REST para repartir gastos e ingresos en grupo, con una app móvil en Flutter que la consume. Grupos con varios administradores, invitaciones, pagos repartidos a partes iguales o por importes exactos, y un ciclo de saldar, confirmar y rechazar cada parte con historial de cambios. Autenticación con JWT y refresh tokens con rotación. Desplegada en Render con PostgreSQL en Neon.
 
 **Stack:** `Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `Flyway` · `Docker` · `GitHub Actions` · `Flutter`
 
-🎬 [Ver demo](https://angelbelzunce.github.io/gastos-compartidos-demo.mp4) · 🔗 [API en producción (Swagger UI)](https://sharex-api-tj5h.onrender.com/swagger-ui/index.html) *(puede tardar unos minutos en despertar)* · código disponible bajo petición
+[Ver demo](https://angelbelzunce.github.io/gastos-compartidos-demo.mp4) · [API en producción (Swagger UI)](https://sharex-api-tj5h.onrender.com/swagger-ui/index.html) *(puede tardar unos minutos en despertar)* · código disponible bajo petición
 
-### 🏋️ myRoutine · app de rutinas de gimnasio
+### myRoutine · app de rutinas de gimnasio
 
 App Android para planificar la semana de entrenamiento, registrar series y seguir la evolución de la fuerza. Desarrollada de principio a fin y disponible en Google Play.
 
@@ -47,7 +47,7 @@ App Android para planificar la semana de entrenamiento, registrar series y segui
 
 <a href="https://play.google.com/store/apps/details?id=com.angelbelzunce.myroutine"><img src="https://angelbelzunce.github.io/img/google-play-badge.png" height="60" alt="Descargar en Google Play"/></a>
 
-🌐 [myroutinefit.com](https://myroutinefit.com)
+[myroutinefit.com](https://myroutinefit.com)
 
 <div align="center">
 <img src="screenshots/myroutine-1.png" width="200" alt="Plan semanal"/>
@@ -61,7 +61,7 @@ App Android para planificar la semana de entrenamiento, registrar series y segui
 <img src="screenshots/myroutine-8.png" width="200" alt="Compartir entrenamiento"/>
 </div>
 
-### 🏠 Rently · gestión de alquileres
+### Rently · gestión de alquileres
 
 App para gestionar propiedades en alquiler: inquilinos, contratos, pagos y documentación.
 
@@ -76,7 +76,11 @@ App para gestionar propiedades en alquiler: inquilinos, contratos, pagos y docum
 
 ---
 
-## 🛠️ Tecnologías
+## Tecnologías
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,mysql,mongodb,firebase,docker,githubactions,flutter,dart,kotlin" alt="Java, Spring, Kafka, PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Flutter, Dart y Kotlin"/>
+</p>
 
 **Backend:** Java · Spring Boot · Spring Data JPA · Spring Security · JWT · Kafka
 
@@ -88,7 +92,7 @@ App para gestionar propiedades en alquiler: inquilinos, contratos, pagos y docum
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 ¿Tienes una oportunidad o quieres hablar de alguno de mis proyectos?
 
