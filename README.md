@@ -78,17 +78,33 @@ App para gestionar propiedades en alquiler: inquilinos, contratos, pagos y docum
 
 ## Tecnologías
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,mysql,mongodb,firebase,docker,githubactions,flutter,dart,kotlin" alt="Java, Spring, Kafka, PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Flutter, Dart y Kotlin"/>
-</p>
+### Lenguajes y frameworks
 
-**Backend:** Java · Spring Boot · Spring Data JPA · Spring Security · JWT · Kafka
+<img src="https://skillicons.dev/icons?i=java,spring,flutter" alt="Java, Spring Boot y Flutter"/>
 
-**Bases de datos:** PostgreSQL · MySQL · MongoDB · Firebase Firestore
+Java · Spring Boot · Spring Data JPA · Flutter
 
-**Calidad y entrega:** JUnit · Mockito · Testcontainers · Docker · GitHub Actions
+### Bases de datos y mensajería
 
-**Móvil:** Flutter · Dart · Firebase · Kotlin
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,kafka" alt="PostgreSQL, MySQL, Firebase y Kafka"/>
+
+PostgreSQL · MySQL · Firebase · Kafka
+
+### Calidad y entrega
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,git" alt="Docker, GitHub Actions y Git"/>
+
+JUnit · Mockito · Testcontainers · Docker · GitHub Actions · Git
+
+### Desarrollo con IA
+
+Claude · Claude Code · Antigravity
+
+### Conocimientos básicos
+
+<img src="https://skillicons.dev/icons?i=kotlin,mongodb,python,html,css" alt="Kotlin, MongoDB, Python, HTML y CSS"/>
+
+Kotlin · Jetpack Compose · MongoDB · Python · HTML · CSS
 
 ---
 
