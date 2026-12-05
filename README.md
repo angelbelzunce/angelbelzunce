@@ -23,21 +23,21 @@ Además de backend, he desarrollado y publicado una app móvil completa con Flut
 
 ## 🚀 Proyectos
 
-### 🏦 API REST Bancaria
+### 🏦 Mini-Banco · API REST bancaria
 
-Backend de un banco sencillo con dos microservicios (cuentas y notificaciones) comunicados por eventos con Kafka.
+Backend de un banco sencillo con tres microservicios: autenticación, cuentas y notificaciones. Transferencias atómicas e idempotentes, control de concurrencia con bloqueo optimista, eventos fiables con Kafka y el patrón Outbox, y JWT firmado con RSA.
 
-**Stack:** `Java 21` · `Spring Boot` · `PostgreSQL` · `Kafka` · `Docker` · `Testcontainers`
+**Stack:** `Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `Flyway` · `Kafka` · `Docker` · `Testcontainers` · `GitHub Actions`
 
-🔗 [Ver código en GitHub](https://github.com/angelbelzunce/api-rest-bancaria)
+🔗 [Ver código en GitHub](https://github.com/angelbelzunce/mini-banco)
 
-### 💸 API REST Gastos Compartidos *(en desarrollo)*
+### 💸 Sharex · gastos compartidos
 
-API para repartir gastos en grupo: usuarios, grupos, invitaciones y pagos, con autenticación JWT.
+API REST para repartir gastos e ingresos en grupo, con una app móvil en Flutter que la consume. Grupos con varios administradores, invitaciones, pagos repartidos a partes iguales o por importes exactos, y un ciclo de saldar, confirmar y rechazar cada parte con historial de cambios. Autenticación con JWT y refresh tokens con rotación. Desplegada en Render con PostgreSQL en Neon.
 
-**Stack:** `Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `Flyway`
+**Stack:** `Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `Flyway` · `Docker` · `GitHub Actions` · `Flutter`
 
-🔗 [Ver código en GitHub](https://github.com/angelbelzunce/shared-expenses-api)
+🔗 [API en producción (Swagger UI)](https://sharex-api-tj5h.onrender.com/swagger-ui/index.html) · código disponible bajo petición
 
 ### 🏋️ myRoutine · app de rutinas de gimnasio
 
